@@ -1,0 +1,5 @@
+cluster,origin,date,events,kind
+6|2007-11-13|ITS>NI,ITS,2007-11-13,1,dissolved
+6|2007-11-14|ITS>NI,ITS,2007-11-14,20,dissolved
+8|2014-10-16|EFDD>NI,EFDD,2014-10-16,48,dissolved
+8|2014-10-20|NI>EFDD,NI,2014-10-20,48,re-formed

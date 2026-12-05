@@ -1,0 +1,26 @@
+step,quantity,value
+1,AMI group / national party / country (gamma=1),0.74-0.86 / 0.44-0.52 / 0.16-0.31
+1,"AMI country, gamma=4, first -> last term",0.45 -> 0.37
+1,"AMI group, gamma=4, first -> last term",0.62 -> 0.73
+1,same group+party together vs different party,0.96-1.00 vs 0.49-0.85
+1,ranking holds in robustness runs,30 of 30
+2,variance dim 1 (per term),0.28 / 0.27 / 0.26 / 0.34 / 0.44
+2,dims beating shuffles,31-38
+2,dims for 80% variance,33-107
+2,held-out accuracy k=0 / k=2 / group label,0.71-0.73 / 0.87-0.93 / 0.91-0.94
+2,share of 20-dim gain at k=2,0.71-0.85
+2,silhouette group / country,0.47-0.69 / -0.36--0.27
+2,arch R2 (per term),0.04 / 0.00 / 0.00 / 0.68 / 0.40
+2,far-left/far-right agreement (2014-19 without M5S),36% / 40% / 43% / 26% / 18%
+3,k=5: AMI group / party / country,0.57-0.77 / 0.54-0.61 / 0.33-0.47
+3,"k=5: same group, different country together (vs original)",0.15-0.41 (vs 0.48-0.85)
+3,"k=5: different group, same country together (vs baseline)",0.01-0.09 (vs 0.00-0.02)
+4,share of votes with a breakaway,0.47-0.77
+4,rebel median lift same group / different group,2.94-4.63 / 1.23-1.90
+5,breakaways decisive vs placebo,0.019-0.030 vs 0.016-0.035
+side 1,EPP voting power (per term),53% / 62% / 41% / 24% / 55%
+6,AUC against group / ideology / residual / faction,"0.62 [0.55, 0.70] / 0.66 [0.60, 0.71] / 0.63 [0.55, 0.71] / 0.58 [0.50, 0.66]"
+side 2,leave AUC / join AUC (all events),"0.62 [0.55, 0.68] / 0.69 [0.63, 0.75]"
+mod,"positive-only beats signed on held-out contrast, matched size",15 of 15 splits
+mod,false candidates dense: A-priori / PCY / multistage,1032 / 343 / 58
+mod,false candidates sparse: A-priori / PCY / multistage,4560 / 158 / 7

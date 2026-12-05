@@ -1,0 +1,20 @@
+step,check,result,baseline or criterion,as expected
+data,44 automated data checks,44 of 44 pass,all pass,True
+code,"unit tests (signed Louvain, A-priori/PCY/multistage, factions)",21 of 21 pass,all pass,True
+1,Louvain seeds: largest AMI spread vs smallest gap between labels,0.042 vs 0.21,spread < gap,True
+1,ranking group > party > country in robustness runs,30 of 30,all runs,True
+1,"pair agreement: same group, different country vs baseline",0.87 vs 0.56,above baseline,True
+2,silhouette by group above shuffled 95th percentile,5 of 5 terms,all terms,True
+2,silhouette by country above shuffled 95th percentile,0 of 5 terms,none (countries at chance),True
+2,dimensions beating shuffled votes (parallel analysis),31-38,> 2: map leaves structure out,True
+2,"held-out accuracy, 2 dimensions vs none",0.87-0.93 vs 0.71-0.73,higher,True
+2,arch in 2020-26 with low far-left/far-right agreement (horseshoe),"R2 0.68/0.40, agreement 26%/18%",agreement < 50%,True
+3,positive-only beats signed Louvain on unseen votes (equal size),15 of 15 splits,decides which method step 3 uses,True
+3,shuffled communities on unseen votes (contrast),max |0.004|,about 0,True
+3,negative edges keep their sign on unseen votes,99%-100%,"real, not noise",True
+4,"A-priori, PCY and multistage PCY give identical itemsets",30 of 30 runs,all,True
+4,"false candidates, PCY -> multistage (dense / sparse)",343 -> 58 / 158 -> 7,fewer,True
+4,"rebel median lift, same group vs different group (2nd check of step 3)",2.9-4.6 vs 1.2-1.9,same group higher,True
+5,breakaways decisive vs random-vote placebo,0.019-0.030 vs 0.016-0.035,about the same as placebo,True
+6,ideology-distance AUC interval excludes 0.5,"0.66 [0.60, 0.71]",CI low > 0.5,True
+6,no future information: switchers' post-switch votes removed before SVD and clustering,by construction,,True
